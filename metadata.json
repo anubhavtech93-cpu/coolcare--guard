@@ -1,0 +1,6 @@
+{
+  "name": "CoolCare & Guard",
+  "description": "Air conditioning and CCTV security storefront with sample starting prices, local cart persistence, and WhatsApp order checkout.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
