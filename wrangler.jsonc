@@ -1,0 +1,9 @@
+{
+  "name": "coolcare--guard",
+  "main": "worker.ts",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  }
+}
